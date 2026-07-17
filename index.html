@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>NUMORA | Smart Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+
+<header>
+<h1>NUMORA</h1>
+<div class="top-controls">
+<span id="datetime"></span>
+<button id="themeBtn">🌙</button>
+</div>
+</header>
+
+<main class="container">
+
+<section class="calculator">
+
+<div class="display-area">
+<div id="previous"></div>
+<div class="result-row">
+<input id="display" type="text" placeholder="0" readonly>
+<button id="copyBtn">📋</button>
+</div>
+</div>
+
+<div class="scientific-buttons">
+<button onclick="scientific('sqrt')">√</button>
+<button onclick="scientific('square')">x²</button>
+<button onclick="scientific('pi')">π</button>
+<button onclick="scientific('inverse')">1/x</button>
+</div>
+
+<div class="buttons">
+<button class="operator" onclick="clearDisplay()">AC</button>
+<button class="operator" onclick="deleteLast()">DEL</button>
+<button class="operator" onclick="percentage()">%</button>
+<button class="operator" onclick="append('/')">÷</button>
+
+<button onclick="append('7')">7</button>
+<button onclick="append('8')">8</button>
+<button onclick="append('9')">9</button>
+<button class="operator" onclick="append('*')">×</button>
+
+<button onclick="append('4')">4</button>
+<button onclick="append('5')">5</button>
+<button onclick="append('6')">6</button>
+<button class="operator" onclick="append('-')">−</button>
+
+<button onclick="append('1')">1</button>
+<button onclick="append('2')">2</button>
+<button onclick="append('3')">3</button>
+<button class="operator" onclick="append('+')">+</button>
+
+<button onclick="append('0')">0</button>
+<button onclick="append('.')">.</button>
+<button class="equal" onclick="calculate()">=</button>
+</div>
+
+</section>
+
+<section class="history">
+<h2>History</h2>
+<button id="clearHistory">Clear History</button>
+<ul id="historyList"></ul>
+</section>
+
+</main>
+
+<footer>
+<p>NUMORA © 2026 | Intelligent Calculations, Simplified.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
